@@ -1,5 +1,7 @@
 # Persona Discord Bot
 
+Follow the issue coordination rules in [AGENTS.md](AGENTS.md).
+
 AI-powered Discord bot with multiple personalities, conflict mediation, and a real-time TUI dashboard.
 
 ## Quick Reference
