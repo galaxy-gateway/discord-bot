@@ -1,5 +1,9 @@
 # Persona Discord Bot
 
+<p align="center">
+  <img src="assets/logo.jpg" alt="discord-bot" width="280">
+</p>
+
 A sophisticated Discord bot that provides AI-powered conversations through different personas. Built with Rust, Serenity, and OpenAI integration.
 
 ## Features
