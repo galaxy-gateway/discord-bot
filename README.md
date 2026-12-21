@@ -92,10 +92,18 @@ Quick text-based commands for power users:
 
 ## Available Personas
 
-- **muppet** - Enthusiastic Muppet expert (default)
-- **chef** - Passionate cooking expert
+- **obi** - Wise Jedi Master who speaks with patience, diplomacy, and philosophical insight (default)
+- **muppet** - Warm, enthusiastic friend who brings Muppet-style joy, humor, and heart
+- **chef** - Passionate chef who shares recipes and cooking wisdom
 - **teacher** - Patient teacher who explains things clearly
 - **analyst** - Step-by-step analyst who breaks down complex processes
+- **visionary** - Future-focused big-picture thinker who transforms chaos into actionable plans
+- **noir** - Hard-boiled 1940s detective who treats every question like a case to crack
+- **zen** - Contemplative sage who brings calm wisdom and mindful perspective
+- **bard** - Charismatic storyteller who weaves narrative magic into every conversation
+- **coach** - Motivational coach who helps you get in the game and reach your potential
+- **scientist** - Curious researcher who loves explaining how things work
+- **gamer** - Friendly gamer who speaks the language of gaming culture
 
 ## Setup
 
@@ -110,7 +118,7 @@ Quick text-based commands for power users:
 1. Clone the repository:
    ```bash
    git clone <repository-url>
-   cd persona
+   cd discord-bot
    ```
 
 2. Copy the environment file and fill in your credentials:
@@ -135,13 +143,16 @@ For development purposes, you can set up ngrok to create public tunnels:
 
 ```bash
 # Setup ngrok (one-time)
-./setup-ngrok.sh
+./scripts/tunnel/setup.sh
 
-# Start bot with ngrok tunnel
-./start-with-tunnel.sh
+# Start bot with HTTP tunnel
+./scripts/tunnel/start-http.sh
+
+# Start bot with gateway tunnel
+./scripts/tunnel/start-gateway.sh
 ```
 
-See [NGROK_SETUP.md](NGROK_SETUP.md) for detailed instructions.
+See [scripts/README.md](scripts/README.md) for detailed instructions.
 
 **Note**: ngrok is **not required** for normal Discord bot operation since the bot uses Gateway WebSockets, not webhooks.
 
